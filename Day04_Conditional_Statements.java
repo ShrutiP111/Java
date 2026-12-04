@@ -1,11 +1,7 @@
-// ========================================================
+
 // JAVA DAILY PRACTICE - DAY 04
 // Topic: Conditional Statements (if, if-else, else-if, switch)
-// File: Day04_Conditional_Statements.java
-//
-// Compile: javac Day04_Conditional_Statements.java
-// Run:     java Day04_Conditional_Statements
-// ========================================================
+
 
 import java.util.Scanner;
 
