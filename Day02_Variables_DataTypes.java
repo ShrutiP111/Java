@@ -1,6 +1,6 @@
 
 // JAVA DAILY PRACTICE - DAY 02
-Topic: Variables, Data Types, and User Input
+//Topic: Variables, Data Types, and User Input
 
 import java.util.Scanner;
 
