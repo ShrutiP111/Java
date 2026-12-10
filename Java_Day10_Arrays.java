@@ -1,11 +1,3 @@
-/*
- * =========================================================
- * JAVA DAY 10: ARRAYS
- * Topics: Array Declaration, Initialization, Traversal,
- *         Searching, Sum, Average, Min, Max, Reverse
- * File name: Java_Day10_Arrays.java
- * =========================================================
- */
 
 import java.util.Arrays;
 
