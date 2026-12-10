@@ -100,33 +100,3 @@ public class Java_Day10_Arrays {
     }
 }
 
-/*
- * =========================================================
- * PRACTICE QUESTIONS
- * =========================================================
- *
- * Q1. Create an integer array of 5 elements and print all
- *     elements using a for loop.
- *
- * Q2. Find the sum of all elements in an array.
- *
- * Q3. Find the average of array elements.
- *
- * Q4. Find the largest element in an array.
- *
- * Q5. Find the smallest element in an array.
- *
- * Q6. Search for a given number using linear search.
- *
- * Q7. Reverse an array without using another array.
- *
- * Q8. Count how many even and odd numbers are present.
- *
- * Q9. Sort an array in ascending order using Arrays.sort().
- *
- * Q10. Find the second-largest element in an array.
- *
- * =========================================================
- * END OF JAVA DAY 10
- * =========================================================
- */
