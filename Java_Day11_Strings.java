@@ -1,11 +1,3 @@
-/*
- * JAVA DAY 11: STRINGS IN JAVA
- * Topics: String creation, length, charAt, substring, equals,
- *         equalsIgnoreCase, concat, contains, indexOf, replace,
- *         toUpperCase, toLowerCase, trim, StringBuilder
- *
- * File name: Java_Day11_Strings.java
- */
 
 public class Java_Day11_Strings {
 
@@ -84,28 +76,4 @@ public class Java_Day11_Strings {
     }
 }
 
-/*
- * PRACTICE QUESTIONS
- *
- * Q1. Take a string and print its length.
- *
- * Q2. Print the first and last characters of a string.
- *
- * Q3. Reverse a string using a loop.
- *
- * Q4. Check whether two strings are equal.
- *
- * Q5. Check whether a string is a palindrome.
- *
- * Q6. Count the number of vowels in a string.
- *
- * Q7. Count the number of words in a sentence.
- *
- * Q8. Convert a string into uppercase.
- *
- * Q9. Remove all spaces from a string.
- *
- * Q10. Find the frequency of a given character in a string.
- *
- * END OF JAVA DAY 11
- */
+
