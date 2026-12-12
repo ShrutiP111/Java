@@ -1,5 +1,3 @@
-// Day 04 - LeetCode 283: Move Zeroe
-// Time Complexity: O(n) | Space Complexity: O(1)
 class Solution {
     public void moveZeroes(int[] nums) {
         int position = 0;
