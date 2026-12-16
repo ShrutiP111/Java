@@ -1,13 +1,3 @@
-/*
-Java Day 16: Comparable and Comparator
-3 Questions with Answers
-Topic: Sorting objects in Java
-
-Q1. Create a Student class and sort students by their marks using Comparable.
-
-Answer:
-*/
-
 import java.util.*;
 
 class Student implements Comparable<Student> {
@@ -90,17 +80,6 @@ class Day16Q2 {
     }
 }
 
-/*
-Output:
-102 Neha 60000.0
-103 Ravi 52000.0
-101 Amit 45000.0
-
-Q3. Sort a list of names alphabetically using Comparator.
-
-Answer:
-*/
-
 class Day16Q3 {
     public static void main(String[] args) {
         List<String> names = new ArrayList<>(
@@ -112,21 +91,3 @@ class Day16Q3 {
         System.out.println(names);
     }
 }
-
-/*
-Output:
-[Amit, Priya, Rahul, Shruti]
-
-Quick Notes:
-1. Comparable is used for a class's natural/default ordering.
-2. Comparable uses the compareTo() method.
-3. Comparator is used to define custom sorting rules.
-4. Comparator commonly uses compare() or a lambda expression.
-5. Collections.sort(list) sorts using the natural ordering when the
-   list elements implement Comparable.
-
-Note:
-Save this file as Java_Day16_Comparable_Comparator_3_QA.java.
-For easy execution, each Day16Q1, Day16Q2, and Day16Q3 class can be
-run separately. Only one class in a Java file should be public.
-*/
