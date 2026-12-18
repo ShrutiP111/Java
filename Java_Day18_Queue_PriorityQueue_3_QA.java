@@ -1,6 +1,3 @@
-// Java Day 18: Queue and PriorityQueue
-// 3 Practice Questions with Answers
-
 import java.util.LinkedList;
 import java.util.PriorityQueue;
 import java.util.Queue;
@@ -59,14 +56,3 @@ public class Java_Day18_Queue_PriorityQueue_3_QA {
         // 40
     }
 }
-
-/*
-Quick Notes:
-1. Queue follows FIFO: First In, First Out.
-2. offer() inserts an element into the queue.
-3. peek() returns the front element without removing it.
-4. poll() returns and removes the front element.
-5. isEmpty() checks whether the queue has no elements.
-6. PriorityQueue processes elements according to priority.
-   By default, numbers are removed in ascending order.
-*/
