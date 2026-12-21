@@ -1,7 +1,3 @@
-// Java Day 21: Lambda Expressions and Functional Interfaces
-// 7 Practice Questions with Answers
-// Java 8 or later
-
 import java.util.Arrays;
 import java.util.List;
 import java.util.function.*;
@@ -52,14 +48,3 @@ public class Java_Day21_Lambda_Functional_Interface_7_QA {
         // Answer: [Amit, Karan, Neha, Riya]
     }
 }
-
-/*
-Quick Notes:
-1. Lambda expressions provide a concise way to implement functional interfaces.
-2. Runnable: task with no arguments and no return value.
-3. Predicate<T>: tests a condition and returns boolean.
-4. Consumer<T>: accepts a value and returns no result.
-5. Function<T, R>: accepts a value and returns a result.
-6. Supplier<T>: supplies a value without taking an argument.
-7. BiFunction<T, U, R>: accepts two arguments and returns a result.
-*/
