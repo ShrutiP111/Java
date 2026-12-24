@@ -1,5 +1,3 @@
-
-
 import java.util.Arrays;
 
 public class Day03_Arrays {
@@ -118,4 +116,3 @@ public class Day03_Arrays {
         System.out.println("Reversed array: " + Arrays.toString(numbers));
     }
 }
-
