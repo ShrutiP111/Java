@@ -1,6 +1,3 @@
-// Java Day 26: File Handling - 7 Questions and Answers
-// Topic: Java File I/O using java.io
-
 import java.io.File;
 import java.io.FileWriter;
 import java.io.FileReader;
@@ -71,15 +68,3 @@ public class JavaDay26FileHandling {
     }
 }
 
-/*
-Interview Notes:
-1. File handling is used to create, read, write, and manage files.
-2. The File class represents a file or directory path.
-3. createNewFile() creates a new empty file if it does not exist.
-4. FileWriter writes character data to a file.
-5. FileReader reads character data from a file.
-6. BufferedReader reads text efficiently, commonly line by line.
-7. FileWriter(file, true) appends data instead of replacing existing content.
-8. try-with-resources automatically closes resources implementing AutoCloseable.
-9. IOException is a checked exception commonly handled during file operations.
-*/
