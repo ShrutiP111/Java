@@ -1,6 +1,3 @@
-// Java Day 27: Multithreading - 7 Questions and Answers
-// Topic: Creating and managing threads in Java
-
 class NumberThread extends Thread {
     @Override
     public void run() {
@@ -87,15 +84,4 @@ public class JavaDay27Multithreading {
     }
 }
 
-/*
-Interview Notes:
-1. Multithreading allows multiple threads to execute concurrently.
-2. A thread is a lightweight unit of execution within a process.
-3. A thread can be created by extending Thread or implementing Runnable.
-4. start() starts a new thread and then the JVM invokes its run() method.
-5. Calling run() directly does not start a new thread.
-6. sleep() pauses the currently executing thread for a specified time.
-7. join() makes the current thread wait for another thread to finish.
-8. isAlive() checks whether a thread has started and has not yet terminated.
-9. Thread scheduling means output order can vary between program runs.
-*/
+
